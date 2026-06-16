@@ -1,0 +1,16 @@
+jupyter
+pandas
+numpy
+transformers
+tqdm
+matplotlib
+langchain-text-splitters
+sentence_transformers
+rank_bm25
+faiss-cpu
+pymorphy3
+accelerate
+# llama-cpp-python  # (--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu130)
+bert_score
+nltk
+# pytorch  # (cuda version 13.1 is needed for my system)
